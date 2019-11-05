@@ -1,5 +1,5 @@
 
-## Step 1:
+## Step 1: (https://github.com/stephanieLGBT/rgl-server-resources/releases/latest)
 
 ![step 1](https://i.imgur.com/uqrlRfZ.png)
 
