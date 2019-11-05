@@ -1,1 +1,1 @@
-Welcome to the rgl-server-resources wiki!
+head on over to the [Installation Tutorial](https://github.com/stephanieLGBT/rgl-server-resources/wiki/Installation-Tutorial) page!
